@@ -22,3 +22,5 @@
   <li>Enter the amount you want to convert</li>
   <li>Click Convert to see the result</li>
 </ul>
+<h2>Live demo</h2>
+<p>https://currency-converter-ten-self.vercel.app/</p>
